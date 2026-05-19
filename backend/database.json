@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "admin-id-123",
+      "name": "Admin User",
+      "email": "admin@test.com",
+      "password": "$2b$10$06EXN0E8XTZWcQn6gu241eygxKAz6GmUy.67oA0cTIn6gxwCJQll2",
+      "role": "authority"
+    },
+    {
+      "id": "ssxg0fygt",
+      "name": "Aadarsh",
+      "email": "aadarsh@gmail.com",
+      "password": "$2b$10$46gPW391K.jdL1w1PG16nOwFZWwdNUeuBoiSJ/Vq0WVT9lQIehVxK",
+      "role": "authority"
+    },
+    {
+      "id": "i2mo2kce3",
+      "name": "demo",
+      "email": "demo@gmail.com",
+      "password": "$2b$10$QPVY65OOUVtnlORtRjoMYO9bfA.luTIbwsowqatwC21VOmoiJmBeO",
+      "role": "student"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "vqskuym9y",
+      "type": "CRITICAL SOS",
+      "urgency": "Critical",
+      "location": "CURRENT LOCATION",
+      "description": "EMERGENCY SOS TRIGGERED.",
+      "isAnonymous": false,
+      "reporterId": "i2mo2kce3",
+      "reporterName": "demo",
+      "status": "Pending",
+      "createdAt": "2026-05-16T17:45:44.833Z"
+    },
+    {
+      "id": "mbxvpcto6",
+      "type": "CRITICAL SOS",
+      "urgency": "Critical",
+      "location": "CURRENT LOCATION (GPS)",
+      "description": "EMERGENCY SOS TRIGGERED. IMMEDIATE ASSISTANCE REQUIRED.",
+      "isAnonymous": false,
+      "reporterId": "i2mo2kce3",
+      "reporterName": "demo",
+      "status": "Investigating",
+      "createdAt": "2026-05-16T17:34:34.294Z"
+    },
+    {
+      "id": "gwlsuuog1",
+      "type": "CRITICAL SOS",
+      "urgency": "Critical",
+      "location": "CURRENT LOCATION (GPS)",
+      "description": "EMERGENCY SOS TRIGGERED. IMMEDIATE ASSISTANCE REQUIRED.",
+      "isAnonymous": false,
+      "reporterId": "i2mo2kce3",
+      "reporterName": "demo",
+      "status": "Pending",
+      "createdAt": "2026-05-16T17:32:57.206Z"
+    }
+  ]
+}
