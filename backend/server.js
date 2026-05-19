@@ -14,7 +14,7 @@ app.use(express.json());
 const server = http.createServer(app);
 const io = new Server(server, { cors: { origin: '*' } });
 
-const JWT_SECRET = 'super-secret-key-change-this-in-prod';
+const JWT_SECRET = process.env.JWT_SECRET || 'super-secret-key-change-this-in-prod';
 const DB_PATH = path.join(__dirname, 'database.json');
 
 // --- DATABASE PERSISTENCE LAYER ---
@@ -191,5 +191,5 @@ io.on('connection', (socket) => {
   });
 });
 
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 server.listen(PORT, () => console.log(`✅ Persistent Backend running on port ${PORT}`));
